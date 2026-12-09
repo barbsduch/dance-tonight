@@ -1,0 +1,25 @@
+# Secrets: never commit real keys
+.env*
+!.env.example
+
+# Dependencies and builds
+node_modules/
+.next/
+out/
+build/
+dist/
+.vercel/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# Supabase local
+supabase/.branches/
+supabase/.temp/
+
+# Logs and OS files
+npm-debug.log*
+*.log
+.DS_Store
+.idea/
+.vscode/
